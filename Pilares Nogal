@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pilares Nogal ofrece Preparatoria Abierta y Prepa en Línea-SEP en Iztapalapa, Ciudad de México. Termina tu preparatoria con nosotros.">
+  <meta name="keywords" content="Pilares Nogal, Preparatoria Abierta, Prepa en Línea, SEP, educación, Iztapalapa, Ciudad de México">
+  <meta name="author" content="Pilares Nogal">
+  <title>Pilares Nogal - Preparatoria Abierta y Prepa en Línea-SEP</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 1rem 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 2rem;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 1rem;
+      font-weight: 700;
+      transition: all 0.3s;
+    }
+
+    nav a:hover {
+      color: #3498db;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80') center/cover;
+      color: white;
+      text-align: center;
+      padding: 4rem 0;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.8rem 1.5rem;
+      background: #3498db;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: all 0.3s;
+    }
+
+    .btn:hover {
+      background: #2980b9;
+    }
+
+    section {
+      padding: 3rem 0;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 2rem;
+      color: #2c3e50;
+    }
+
+    ul {
+      list-style: disc;
+      margin-left: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .section-image {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+      margin: 1rem 0;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .map-container {
+      margin: 2rem 0;
+      text-align: center;
+    }
+
+    .map-container iframe {
+      width: 100%;
+      max-width: 600px;
+      height: 400px;
+      border: none;
+      border-radius: 10px;
+    }
+
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 1rem 0;
+      margin-top: 2rem;
+    }
+
+    @media (max-width: 768px) {
+      header .container {
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      nav a {
+        margin: 0.5rem;
+      }
+
+      .hero h2 {
+        font-size: 1.8rem;
+      }
+
+      .map-container iframe {
+        height: 300px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>PILARES NOGAL</h1>
+      <nav role="navigation">
+        <a href="#about">Preparatoria Abierta-SEP</a>
+        <a href="#courses">Prepa en Línea-SEP</a>
+        <a href="#contact">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h2>Termina tu Prepa</h2>
+      <p>Ven, aprende y diviértete en Pilares Nogal</p>
+      <a href="#courses" class="btn">Información</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <h2>Preparatoria Abierta</h2>
+      <img src="https://images.unsplash.com/photo-1516321310762-479e93c80207?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Estudiantes en la Preparatoria Abierta de Pilares Nogal" class="section-image">
+      <p>La Preparatoria Abierta consta de 23 módulos, cada uno acreditado con un examen. El costo por examen es de $95 (pago directo en el banco). No hay tiempo mínimo ni máximo para concluir.</p>
+      <h3>Requisitos:</h3>
+      <ul>
+        <li>INE (si es menor de edad, puede ser la INE del tutor)</li>
+        <li>Certificado de secundaria</li>
+        <li>Comprobante de domicilio (no mayor a 3 meses)</li>
+        <li>Acta de nacimiento</li>
+        <li>CURP</li>
+        <li>Correo electrónico vigente y con acceso</li>
+        <li>Número de teléfono de contacto</li>
+      </ul>
+      <p>Consulta más información en la página oficial: <a href="https://prepaabierta.sep.gob.mx/" target="_blank" rel="noopener">Prepa Abierta SEP</a></p>
+    </div>
+  </section>
+
+  <section id="courses">
+    <div class="container">
+      <h2>Prepa en Línea-SEP</h2>
+      <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Estudio en línea en Pilares Nogal" class="section-image">
+      <p>La Prepa en Línea-SEP consta de 23 módulos, cada uno con duración de 1 mes. En cada módulo se deben entregar tareas, participar en foros y contestar exámenes. El tiempo para concluir es de 2 años y medio, no puede ser menos.</p>
+      <h3>Requisitos:</h3>
+      <ul>
+        <li>Certificado de secundaria</li>
+        <li>Acta de nacimiento</li>
+        <li>CURP</li>
+        <li>Todos los documentos deben estar en formato PDF. Si no los tienes en este formato, puedes acudir a PILARES NOGAL para recibir ayuda.</li>
+      </ul>
+      <p>Las inscripciones son cada mes. Pregunta por las fechas exactas. Consulta más información en: <a href="https://prepaenlinea.sep.gob.mx/" target="_blank" rel="noopener">Prepa en Línea SEP</a></p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <h2>Contacto y Ubicación</h2>
+      <p><strong>Correo:</strong> pilaresnogal9@gmail.com</p>
+      <p><strong>Dirección:</strong> Fresnos, S/N, esquina Nogal, Citlalli, Iztapalapa, 09660 Ciudad de México, CDMX</p>
+      <div class="map-container">
+        <!-- Replace with a valid Google Maps embed URL -->
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3764.766003346599!2d-99.09967288509524!3d19.33009398693774!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDE5JzQ4LjMiTiA5OcKwMDUnNTguOCJX!5e0!3m2!1ses!2smx!4v1635781234567!5m2!1ses!2smx" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="current-year"></span> Pilares Nogal. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+  <script>
+    document.getElementById("current-year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
